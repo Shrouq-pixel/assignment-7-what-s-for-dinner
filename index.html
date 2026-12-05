@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">🍴</span>
+            <div>
+                <h2>What's For Dinner</h2>
+                <p>Your daily meal inspiration</p>
+            </div>
+        </div>
+
+        <div class="header-icons">
+            <button id="favoritesBtn" title="Favorites"></button>
+            <button id="historyBtn" title="History">◷</button>
+            <button id="settingsBtn" title="Settings">⚙</button>
+            <div class="profile">👤</div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="recipe-card">
+
+            <div class="recipe-image-section">
+                <img id="mealImage" src="" alt="Meal Image">
+
+                <div class="rating">
+                    ⭐ <span id="rating">4.8</span>
+                    <span id="reviews">(120 reviews)</span>
+                </div>
+
+                <div class="meal-info">
+                    <div>
+                        <span>◷</span>
+                        <p>Prep Time</p>
+                        <strong id="prepTime">20 min</strong>
+                    </div>
+
+                    <div>
+                        <span>♨</span>
+                        <p>Cook Time</p>
+                        <strong id="cookTime">30 min</strong>
+                    </div>
+
+                    <div>
+                        <span>♟</span>
+                        <p>Servings</p>
+                        <div class="servings-control">
+                            <button id="decreaseServings"></button>
+                            <strong id="servings">4</strong>
+                            <button id="increaseServings">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-content">
+
+                <div class="recipe-top">
+                    <div class="tags">
+                        <span id="difficulty">Easy</span>
+                        <span id="category">Asian</span>
+                    </div>
+
+                    <div class="actions">
+                        <button id="bookmarkBtn" title="Add to favorites"></button>
+                        <button id="shareBtn" title="Share recipe">↗</button>
+                    </div>
+                </div>
+
+                <h1 id="mealName">Vegetable Curry</h1>
+
+                <p id="description" class="description">
+                    A delicious meal for everyone.
+                </p>
+
+                <div id="warning" class="warning">
+                    ⚠️ Extended Preparation Time
+                    <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                </div>
+
+                <nav class="tabs">
+                    <button class="tab active" data-tab="ingredients">☷ Ingredients</button>
+                    <button class="tab" data-tab="instructions">▣ Instructions</button>
+                    <button class="tab" data-tab="nutrition">◉ Nutrition</button>
+                    <button class="tab" data-tab="tips">♧ Chef's Tips</button>
+                </nav>
+
+                <div id="tabContent" class="tab-content"></div>
+
+                <button id="tryAnotherRecipe" class="random-btn">
+                    ↻ Try Another Recipe
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="./js/index.js"></script>
+</body>
+</html>
